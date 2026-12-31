@@ -1,0 +1,6 @@
+{
+  "name": "Looma",
+  "description": "A minimalist memory and puzzle matching game with warm earth tones, 3D card flips, streak multipliers, and geometric AI-inspired icons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
